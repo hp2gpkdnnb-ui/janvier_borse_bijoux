@@ -1,0 +1,27 @@
+body{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;line-height:1.7;color:#2b2b2b;background:#fff;max-width:980px;margin:0 auto;padding:0 24px 48px}
+header img{width:100%;height:auto;display:block;margin:0 0 16px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:0 0 32px;font-size:19px;letter-spacing:1px;text-transform:uppercase}
+nav a{color:#2b2b2b;text-decoration:none;border-bottom:1px solid transparent}
+nav a.on,nav a:hover{border-bottom-color:#2b2b2b}
+.artigianalita{display:flex;gap:16px;margin-bottom:40px;flex-wrap:wrap}
+.artigianalita img{width:31%;height:auto}
+.testo-artigianalita{font-style:italic;font-size:24px;margin-bottom:40px}
+.video{text-align:center;margin:0 0 40px}
+.video video{width:60%;max-width:420px;height:auto}
+h1{font-size:40px;font-weight:600;text-align:center;margin:8px 0 4px;line-height:1.2}
+h2{font-size:28px;font-weight:600;margin:32px 0 8px}
+.codice{text-align:center;font-size:18px;letter-spacing:3px;text-transform:uppercase;margin:0}
+.lead{text-align:center;font-style:italic;font-size:24px;margin:16px auto 32px;max-width:760px}
+.borsa{text-align:center;margin-bottom:24px}
+.borsa img{width:70%;max-width:600px;height:auto;margin-bottom:16px}
+.autenticita{text-align:center;font-style:italic;font-size:26px;font-weight:600;letter-spacing:1px;margin-bottom:8px}
+.numero{text-align:center;font-size:44px;font-weight:600;letter-spacing:3px;margin:0 0 32px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 24px}dt{font-weight:600}dd{margin:0}
+.sw{display:inline-block;width:16px;height:16px;border-radius:50%;margin-right:8px;vertical-align:-2px;border:1px solid #0002}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px;margin:0 0 48px}
+.card{text-align:center;color:#2b2b2b;text-decoration:none}
+.card img,.ph{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;margin-bottom:8px}
+.ph{background:#f1ede8;display:flex;align-items:center;justify-content:center;font-style:italic}
+.card span{display:block;font-size:26px;font-weight:600}.card small{letter-spacing:2px;font-size:16px}
+footer{text-align:center;margin-top:48px}
+@media(max-width:640px){body{font-size:19px;padding:0 16px 40px}.artigianalita img{width:100%}.borsa img,.video video{width:100%}h1{font-size:32px}.numero{font-size:40px}}
